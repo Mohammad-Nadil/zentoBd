@@ -1,0 +1,359 @@
+<!doctype html>
+
+<html className="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Order Success | ZentoBD</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ec5b13",
+              "background-light": "#f8f6f6",
+              "background-dark": "#221610",
+            },
+            fontFamily: {
+              display: ["Public Sans"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    className="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased"
+  >
+    <!-- Top Navigation -->
+    <header
+      className="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md"
+    >
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex h-16 items-center justify-between">
+          <div className="flex items-center gap-2">
+            <div
+              className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white"
+            >
+              <span className="material-symbols-outlined">package_2</span>
+            </div>
+            <span
+              className="text-xl font-bold tracking-tight text-slate-900 dark:text-white uppercase"
+              >ZentoBD</span
+            >
+          </div>
+          <nav className="hidden md:flex items-center gap-8">
+            <a
+              className="text-sm font-medium hover:text-primary transition-colors"
+              href="#"
+              >Products</a
+            >
+            <a
+              className="text-sm font-medium hover:text-primary transition-colors"
+              href="#"
+              >Support</a
+            >
+          </nav>
+          <div className="flex items-center gap-4">
+            <button
+              className="p-2 text-slate-600 dark:text-slate-400 hover:text-primary transition-colors"
+            >
+              <span className="material-symbols-outlined">search</span>
+            </button>
+            <button
+              className="p-2 text-slate-600 dark:text-slate-400 hover:text-primary transition-colors"
+            >
+              <span className="material-symbols-outlined">person</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main className="max-w-3xl mx-auto px-4 py-12 md:py-20">
+      <!-- Success Animation/Icon Area -->
+      <div className="flex flex-col items-center text-center mb-12">
+        <div
+          className="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400"
+        >
+          <span className="material-symbols-outlined text-5xl font-bold"
+            >check_circle</span
+          >
+        </div>
+        <h1
+          className="text-3xl md:text-4xl font-black text-slate-900 dark:text-white mb-3"
+        >
+          Thank You for Your Order!
+        </h1>
+        <p className="text-lg text-slate-600 dark:text-slate-400">
+          Your order
+          <span className="font-bold text-slate-900 dark:text-white"
+            >#ZBD-7842</span
+          >
+          has been placed successfully.
+        </p>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-1 gap-8">
+        <!-- Order Summary Card -->
+        <div
+          className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm"
+        >
+          <div className="p-6 border-b border-slate-100 dark:border-slate-800">
+            <h2 className="text-lg font-bold">Order Summary</h2>
+          </div>
+          <div className="p-6 space-y-6">
+            <div className="flex items-center gap-4">
+              <div
+                className="h-24 w-24 flex-shrink-0 overflow-hidden rounded-lg border border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-800"
+              >
+                <img
+                  alt="Product Image"
+                  className="h-full w-full object-cover"
+                  data-alt="Minimalist white wristwatch on a plain background"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsqbuIVaGBwem6NSTUb6Nu_RcOPDLoFUnnWD66HrVQPcSzyI5tXwsPK8zDSNpd3ug-1ABGK_TndnToaTbeHMfiuZzHMk4W_po3yKdkPiDdzN5f3Xn_aMPyF7BywgguIC3mJ0U6_Oefu_c1a6UBzXRb7bNEv_20gATSnLPfJDCEwL1sRRIzNI1aeQNCfDR_QUqoB8yIiz5rzYd1A0t_EZwfKc6ttuD5KGjdH_tP-95e88pXdTPC6aO9353dcoVS7kCQazz7_G0Nmr62"
+                />
+              </div>
+              <div className="flex flex-1 flex-col">
+                <h3 className="font-bold text-slate-900 dark:text-white">
+                  Zento Pro Series Watch
+                </h3>
+                <p
+                  className="text-sm text-slate-500 dark:text-slate-400 italic"
+                >
+                  Limited Edition - Space Black
+                </p>
+                <p className="mt-1 text-sm font-semibold">Qty: 1</p>
+              </div>
+              <div className="text-right">
+                <p className="font-bold text-slate-900 dark:text-white">
+                  $249.00
+                </p>
+              </div>
+            </div>
+            <div
+              className="pt-6 border-t border-slate-100 dark:border-slate-800 space-y-2"
+            >
+              <div className="flex justify-between text-sm">
+                <span className="text-slate-600 dark:text-slate-400"
+                  >Subtotal</span
+                >
+                <span className="font-medium">$249.00</span>
+              </div>
+              <div className="flex justify-between text-sm">
+                <span className="text-slate-600 dark:text-slate-400"
+                  >Shipping</span
+                >
+                <span className="text-green-600 font-medium">Free</span>
+              </div>
+              <div className="flex justify-between text-sm">
+                <span className="text-slate-600 dark:text-slate-400">Tax</span>
+                <span className="font-medium">$12.45</span>
+              </div>
+              <div
+                className="flex justify-between text-lg font-bold pt-4 text-slate-900 dark:text-white"
+              >
+                <span>Total</span>
+                <span className="text-primary">$261.45</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Next Steps -->
+        <div
+          className="bg-primary/5 dark:bg-primary/10 rounded-xl p-8 border border-primary/10"
+        >
+          <h3 className="text-xl font-bold mb-6 flex items-center gap-2">
+            <span className="material-symbols-outlined text-primary"
+              >local_shipping</span
+            >
+            What happens next
+          </h3>
+          <div className="space-y-6">
+            <div className="flex gap-4">
+              <div
+                className="flex-shrink-0 h-6 w-6 rounded-full bg-primary flex items-center justify-center text-white text-xs font-bold"
+              >
+                1
+              </div>
+              <div>
+                <p className="font-bold text-slate-900 dark:text-white">
+                  Order Confirmation
+                </p>
+                <p className="text-sm text-slate-600 dark:text-slate-400">
+                  You will receive a confirmation email shortly with your order
+                  details and receipt.
+                </p>
+              </div>
+            </div>
+            <div className="flex gap-4">
+              <div
+                className="flex-shrink-0 h-6 w-6 rounded-full bg-primary flex items-center justify-center text-white text-xs font-bold"
+              >
+                2
+              </div>
+              <div>
+                <p className="font-bold text-slate-900 dark:text-white">
+                  Order Processing
+                </p>
+                <p className="text-sm text-slate-600 dark:text-slate-400">
+                  Our team is preparing your package. We usually ship within 24
+                  hours.
+                </p>
+              </div>
+            </div>
+            <div className="flex gap-4">
+              <div
+                className="flex-shrink-0 h-6 w-6 rounded-full bg-primary flex items-center justify-center text-white text-xs font-bold"
+              >
+                3
+              </div>
+              <div>
+                <p className="font-bold text-slate-900 dark:text-white">
+                  Shipping Notification
+                </p>
+                <p className="text-sm text-slate-600 dark:text-slate-400">
+                  Once your order ships, we'll send a tracking link directly to
+                  your inbox.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Actions -->
+      <div
+        className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4"
+      >
+        <a
+          className="w-full sm:w-auto px-8 py-4 bg-primary text-white font-bold rounded-xl hover:opacity-90 transition-opacity text-center flex items-center justify-center gap-2"
+          href="/dashboard.html"
+        >
+          Continue Shopping
+          <span className="material-symbols-outlined text-sm"
+            >arrow_forward</span
+          >
+        </a>
+        <a
+          href="/invoice.html"
+          className="w-full sm:w-auto px-8 py-4 bg-transparent border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors text-center"
+        >
+          Track Your Order
+        </a>
+      </div>
+      <!-- Support Info -->
+      <p
+        className="mt-12 text-center text-sm text-slate-500 dark:text-slate-400"
+      >
+        Need help with your order?
+        <a className="text-primary font-bold hover:underline" href="#"
+          >Contact our support team</a
+        >
+      </p>
+    </main>
+    <footer
+      className="mt-20 border-t border-slate-200 dark:border-slate-800 py-12 bg-white dark:bg-background-dark/50"
+    >
+      <div className="max-w-5xl mx-auto px-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
+          <div>
+            <h4
+              className="font-bold mb-4 uppercase text-xs tracking-widest text-slate-400"
+            >
+              Shop
+            </h4>
+            <ul className="space-y-2 text-sm">
+              <li>
+                <a className="hover:text-primary" href="#">All Products</a>
+              </li>
+              <li>
+                <a className="hover:text-primary" href="#">New Arrivals</a>
+              </li>
+              <li>
+                <a className="hover:text-primary" href="#">Best Sellers</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4
+              className="font-bold mb-4 uppercase text-xs tracking-widest text-slate-400"
+            >
+              Company
+            </h4>
+            <ul className="space-y-2 text-sm">
+              <li><a className="hover:text-primary" href="#">About Us</a></li>
+              <li><a className="hover:text-primary" href="#">Careers</a></li>
+              <li><a className="hover:text-primary" href="#">Blog</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4
+              className="font-bold mb-4 uppercase text-xs tracking-widest text-slate-400"
+            >
+              Support
+            </h4>
+            <ul className="space-y-2 text-sm">
+              <li>
+                <a className="hover:text-primary" href="#">Shipping Policy</a>
+              </li>
+              <li>
+                <a className="hover:text-primary" href="#"
+                  >Refunds &amp; Returns</a
+                >
+              </li>
+              <li><a className="hover:text-primary" href="#">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4
+              className="font-bold mb-4 uppercase text-xs tracking-widest text-slate-400"
+            >
+              Connect
+            </h4>
+            <div className="flex gap-4">
+              <a
+                className="h-10 w-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 hover:text-primary transition-colors"
+                href="#"
+              >
+                <span className="material-symbols-outlined">share</span>
+              </a>
+              <a
+                className="h-10 w-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 hover:text-primary transition-colors"
+                href="#"
+              >
+                <span className="material-symbols-outlined">mail</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div
+          className="pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500"
+        >
+          <p>© 2024 ZentoBD. All rights reserved.</p>
+          <div className="flex gap-6">
+            <a className="hover:text-primary" href="#">Privacy Policy</a>
+            <a className="hover:text-primary" href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
